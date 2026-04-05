@@ -1,0 +1,11 @@
+#!/bin/bash
+set -e
+# Configure Git SSH keys for GitHub
+ssh-keygen -t ed25519 -N '' -C 'test@example.com' -f '$HOME/.ssh/id_ed25519'
+ssh-agent -s
+ssh-add $HOME/.ssh/id_ed25519
+echo 'Copy the following passphrase and save it in your GitHub account (https://github.com/settings/keys)'
+cat $HOME/.ssh/id_ed25519.pub
+read -p 'Press Enter to continue when the passphrase is stored'
+# Install tmux terminal multiplexer
+brew install tmux

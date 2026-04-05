@@ -1,0 +1,12 @@
+[
+  {
+    "description": "Configure Git SSH keys for GitHub",
+    "program": "gitconfig",
+    "run": true
+  },
+  {
+    "description": "Install tmux terminal multiplexer",
+    "program": "tmux",
+    "run": true
+  }
+]
